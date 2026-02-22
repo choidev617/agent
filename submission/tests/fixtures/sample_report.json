@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-02-18T12:00:00Z",
+  "tool_version": "0.1.0",
+  "total_providers_scanned": 2,
+  "total_providers_flagged": 1,
+  "signal_counts": {
+    "excluded_provider": 1,
+    "billing_outlier": 0,
+    "rapid_escalation": 0,
+    "workforce_impossibility": 0,
+    "shared_official": 0,
+    "geographic_implausibility": 0
+  },
+  "flagged_providers": [
+    {
+      "npi": "1111111111",
+      "signals": [
+        {"signal_type": "excluded_provider", "severity": "critical", "evidence": {"paid_after_exclusion": 9000.0}}
+      ]
+    }
+  ]
+}
